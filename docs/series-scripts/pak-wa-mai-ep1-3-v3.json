@@ -1,0 +1,1490 @@
+{
+ "EP1": {
+  "title": "ไม่รู้จักครับ",
+  "scenes": [
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด",
+     "แพรว"
+    ],
+    "beat": "Hook: แพรวกระซิบข่าวผู้จัดการใหม่",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Bright modern open-plan office in Bangkok, morning sun through tall windows, rows of desks with monitors showing code, potted plants, colleagues working softly out of focus in the background. Medium close-up on her, three-quarter view over the partition, his shoulder and glasses soft in the left foreground; fixed camera. <Picture 2> Thai woman, 24, short bob with bangs, colorful knitted cardigan, is already leaning over the desk partition toward <Picture 1> slim Thai man, 25, black round-frame glasses, slightly messy short black hair, light-blue oxford shirt, navy chinos, office ID lanyard, in the first frame and whispers with a teasing grin: \"ได้ข่าวว่าผู้จัดการใหม่สวยมากเลยนะพี่เป็ด\" Only the woman with the bob speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: keyboard clicks, office chatter\nnon_diegetic_music: light quirky pizzicato, quiet under her voice"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด"
+    ],
+    "beat": "เป็ดยักไหล่ ได้ยินเสียงประตู",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Bright modern open-plan office in Bangkok, morning sun through tall windows, rows of desks with monitors showing code, potted plants, colleagues working softly out of focus in the background. Medium close-up, three-quarter view, eye level; fixed camera. <Picture 1> slim Thai man, 25, black round-frame glasses, slightly messy short black hair, light-blue oxford shirt, navy chinos, office ID lanyard, sits at his desk, shrugs without interest and lifts his coffee cup to sip; at the end a door chime sounds and he glances up toward the entrance. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: keyboard clicks, a door chime at the very end\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เอิล"
+    ],
+    "beat": "เอิลเดินเข้าออฟฟิศ แนะนำตัว",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Bright modern open-plan office in Bangkok, morning sun through tall windows, rows of desks with monitors showing code, potted plants, colleagues working softly out of focus in the background. A glass entrance door behind her. Starts as a medium-full shot and the camera slowly pulls back as she walks toward it, ending on a medium close-up of her face. <Picture 1> Thai woman, 25, long dark-brown wavy hair, cream silk blouse, black blazer, black slim trousers, small gold star pendant necklace, is already walking in through the glass door in the first frame, confident, hair moving softly; she stops in the aisle, smiles at the room and says: \"สวัสดีค่ะ เอิลนะคะ ผู้จัดการฝ่ายการตลาดคนใหม่\" Only the woman in the black blazer speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: footsteps, murmurs dying down\nnon_diegetic_music: soft romantic synth swell, quiet under her voice"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: รองเท้าส้นสูงก้าวเข้ามา",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Bright modern open-plan office in Bangkok, morning sun through tall windows, rows of desks with monitors showing code, potted plants, colleagues working softly out of focus in the background. Low ground-level close-up of the floor, fixed camera. A woman's black high heels and the hem of black slim trousers step confidently across the polished office floor toward the camera. No faces in frame. No subtitles, no captions, no on-screen text.\noverall_soundscape: heels clicking on the floor\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด"
+    ],
+    "beat": "เป็ดสำลักกาแฟ (เสียงในใจ)",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Bright modern open-plan office in Bangkok, morning sun through tall windows, rows of desks with monitors showing code, potted plants, colleagues working softly out of focus in the background. Close-up, three-quarter view; fixed camera. <Picture 1> slim Thai man, 25, black round-frame glasses, slightly messy short black hair, light-blue oxford shirt, navy chinos, office ID lanyard, has the coffee cup at his lips, chokes on the coffee, coughs into the cup and stares toward the entrance, eyes wide behind his round glasses: \"ไม่จริง... เอิล?\" The quoted thought is an inner voice-over, not spoken aloud: the cup covers his mouth the whole time. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: coffee splutter, coughing, comic sting\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด",
+     "เอิล"
+    ],
+    "beat": "เอิลจำเป็ดได้ ถาม",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Bright modern open-plan office in Bangkok, morning sun through tall windows, rows of desks with monitors showing code, potted plants, colleagues working softly out of focus in the background. Over-the-shoulder from behind him: his back of head and shoulder soft in the left foreground, she is in sharp focus in a medium close-up, slightly above his eye line; fixed camera. <Picture 2> Thai woman, 25, long dark-brown wavy hair, cream silk blouse, black blazer, black slim trousers, small gold star pendant necklace, stops beside the desk of <Picture 1> slim Thai man, 25, black round-frame glasses, slightly messy short black hair, light-blue oxford shirt, navy chinos, office ID lanyard, looks down at him, her eyes light up and she asks with a hopeful smile: \"เป็ด? ม.6/2 โรงเรียนเดียวกันใช่ไหม\" Only the woman speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: quiet office hum, one heartbeat thump\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด"
+    ],
+    "beat": "เป็ดนิ่งค้าง (เสียงในใจ)",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Bright modern open-plan office in Bangkok, morning sun through tall windows, rows of desks with monitors showing code, potted plants, colleagues working softly out of focus in the background. Extreme close-up on his eyes behind the round glasses; his mouth is below the frame for the whole clip; fixed camera. <Picture 1> slim Thai man, 25, black round-frame glasses, slightly messy short black hair, light-blue oxford shirt, navy chinos, office ID lanyard, looks up at her, frozen, his eyes darting left and right, a bead of sweat on his temple: \"บอกว่าใช่! บอกสิ!\" The quoted thought is an inner voice-over, not spoken aloud: his mouth is out of frame. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: heartbeat getting faster\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด"
+    ],
+    "beat": "เป็ดลุกขึ้นปฏิเสธ",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Bright modern open-plan office in Bangkok, morning sun through tall windows, rows of desks with monitors showing code, potted plants, colleagues working softly out of focus in the background. Medium close-up, three-quarter view toward her off-screen right; fixed camera. <Picture 1> slim Thai man, 25, black round-frame glasses, slightly messy short black hair, light-blue oxford shirt, navy chinos, office ID lanyard, stands up stiffly in the first second, bows awkwardly and says with a forced polite smile: \"ขอโทษครับ... น่าจะจำผิดคนแล้วครับ\" Only the man speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: chair rolling back, quiet office\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: มือเอิลกำแท็บเล็ตแน่น",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Bright modern open-plan office in Bangkok, morning sun through tall windows, rows of desks with monitors showing code, potted plants, colleagues working softly out of focus in the background. Close-up of hands at waist height, fixed camera. A woman's hands in black blazer sleeves holding a tablet against her body; her fingers slowly tighten around its edge. No faces in frame. No subtitles, no captions, no on-screen text.\noverall_soundscape: quiet office hum\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เอิล"
+    ],
+    "beat": "รอยยิ้มเอิลหายไป",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Bright modern open-plan office in Bangkok, morning sun through tall windows, rows of desks with monitors showing code, potted plants, colleagues working softly out of focus in the background. Close-up on her face, three-quarter view; fixed camera. <Picture 1> Thai woman, 25, long dark-brown wavy hair, cream silk blouse, black blazer, black slim trousers, small gold star pendant necklace, hears the answer, her smile slowly falters; she gives a small polite nod, lowers her eyes, turns and walks out of the frame. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: distant phone ring\nnon_diegetic_music: a single low piano note"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เป็ด"
+    ],
+    "beat": "เป็ดตบหน้าตัวเองหน้ากระจก",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Office restroom, white tiles, a wide mirror above a row of sinks, cool fluorescent light. Medium close-up of his reflection in the mirror, the camera behind his shoulder; fixed camera. <Picture 1> slim Thai man, 25, black round-frame glasses, slightly messy short black hair, light-blue oxford shirt, navy chinos, office ID lanyard, is already gripping the sink in the first frame, glares at his reflection, slaps both cheeks and groans at himself: \"ไอ้เป็ด... มึงพูดอะไรออกไป\" Only the man speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: tap dripping, two slaps\nnon_diegetic_music: a comic bassoon note after the line"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "แฟลชแบ็ก: นมกล่องบนโต๊ะ",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Empty Thai high-school classroom at dawn, rows of wooden desks, tall windows with white curtains, green trees outside, a cream wooden door with a glass panel, warm golden light and dust in the air. Slow push-in toward one desk by the window. A pink strawberry-milk carton with a yellow sticky note with a hand-drawn star sits alone on the desk in the golden light. No faces in frame. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: morning birds, a distant school bell\nnon_diegetic_music: nostalgic acoustic guitar begins"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: มือเด็กผู้ชายวางนม",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Empty Thai high-school classroom at dawn, rows of wooden desks, tall windows with white curtains, green trees outside, a cream wooden door with a glass panel, warm golden light and dust in the air. Close-up on the desktop, fixed camera. A teenage boy's hand in a white short-sleeve school shirt sets the pink strawberry-milk carton with the star note on the desk and pulls away quickly. No faces in frame. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: carton set down softly\nnon_diegetic_music: nostalgic acoustic guitar continues"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "เป็ด ม.ปลาย แอบมองหลังประตู",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Empty Thai high-school classroom at dawn, rows of wooden desks, tall windows with white curtains, green trees outside, a cream wooden door with a glass panel, warm golden light and dust in the air. Medium close-up at the edge of the open door; fixed camera. <Picture 1> thin Thai teenage boy, about 16, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, hides behind the open classroom door and peeks out with one eye, nervous, pushing his glasses up. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: footsteps approaching outside\nnon_diegetic_music: nostalgic acoustic guitar continues"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เอิล ม.ปลาย"
+    ],
+    "beat": "เอิล ม.ปลาย อ่านโน้ต",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Empty Thai high-school classroom at dawn, rows of wooden desks, tall windows with white curtains, green trees outside, a cream wooden door with a glass panel, warm golden light and dust in the air. Medium close-up, three-quarter view, window light on her face; fixed camera. <Picture 1> Thai teenage girl, about 16, long straight black hair half-up with a white ribbon, Thai school uniform: white short-sleeve blouse with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, navy pleated skirt, is already standing at the desk holding the yellow star note; she reads it aloud softly: \"วันนี้ก็ยิ้มสวยนะ\" then breaks into a smile and looks around the empty room. Only the girl speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: paper rustle, birds\nnon_diegetic_music: warm acoustic guitar, quiet under her voice"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด",
+     "เอิล"
+    ],
+    "beat": "เอิลขอทำงานคู่กับเป็ด",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Modern Bangkok office meeting room, glass walls, a long white table with open laptops, a project board with colorful sticky notes, colleagues seated at the far end softly out of focus. Over-the-shoulder from behind him across the table: his shoulder soft in the right foreground, she stands at the head of the table in a sharp medium shot; fixed camera. <Picture 2> Thai woman, 25, long dark-brown wavy hair, cream silk blouse, black blazer, black slim trousers, small gold star pendant necklace, points across the table at <Picture 1> slim Thai man, 25, black round-frame glasses, slightly messy short black hair, light-blue oxford shirt, navy chinos, office ID lanyard, and says with a confident smile: \"โปรเจกต์นี้ ฉันขอทำงานคู่กับคุณเป็ดนะคะ\" Only the woman speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: aircon hum, colleagues murmur\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด"
+    ],
+    "beat": "เป็ดอึ้ง",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Modern Bangkok office meeting room, glass walls, a long white table with open laptops, a project board with colorful sticky notes, colleagues seated at the far end softly out of focus. Close-up, three-quarter view; fixed camera. <Picture 1> slim Thai man, 25, black round-frame glasses, slightly messy short black hair, light-blue oxford shirt, navy chinos, office ID lanyard, blinks twice, frozen, as the colleagues behind him slowly turn their heads to look at him. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: a pen drops, murmurs stop\nnon_diegetic_music: comic pizzicato pluck"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด",
+     "เอิล"
+    ],
+    "beat": "เอิล: เริ่มรู้จักกันใหม่",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Modern Bangkok office meeting room, glass walls, a long white table with open laptops, a project board with colorful sticky notes, colleagues seated at the far end softly out of focus. Medium close-up on her, both seated side by side at the table, his shoulder soft in the left foreground; fixed camera. <Picture 2> Thai woman, 25, long dark-brown wavy hair, cream silk blouse, black blazer, black slim trousers, small gold star pendant necklace, leans closer to <Picture 1> slim Thai man, 25, black round-frame glasses, slightly messy short black hair, light-blue oxford shirt, navy chinos, office ID lanyard, with a playful smile and says: \"เรามาเริ่มรู้จักกันใหม่ ตั้งแต่วันนี้เลยละกัน\" Only the woman speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: aircon hum\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด"
+    ],
+    "beat": "เป็ดสะดุ้ง สายตาตกไปที่กล่องนม",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Modern Bangkok office meeting room, glass walls, a long white table with open laptops, a project board with colorful sticky notes, colleagues seated at the far end softly out of focus. Close-up, three-quarter view; fixed camera. <Picture 1> slim Thai man, 25, black round-frame glasses, slightly messy short black hair, light-blue oxford shirt, navy chinos, office ID lanyard, leans back, startled by how close she is, then his eyes drop down to something on the table beside her laptop. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text.\noverall_soundscape: chair creak, heartbeat\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "Cliffhanger: กล่องนมข้างแล็ปท็อป",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Modern Bangkok office meeting room, glass walls, a long white table with open laptops, a project board with colorful sticky notes, colleagues seated at the far end softly out of focus. Slow push-in on the table. A pink strawberry-milk carton stands beside an open laptop on the white table. No faces in frame. No subtitles, no captions, no on-screen text.\noverall_soundscape: heartbeat\nnon_diegetic_music: romantic theme rises, cut to silence"
+   }
+  ],
+  "edit": [
+   {
+    "audio": {
+     "shot": 1,
+     "key": "praew",
+     "in": 0.3,
+     "out": 4.6
+    },
+    "picture": [
+     {
+      "shot": 1,
+      "key": "praew",
+      "in": 0.3,
+      "out": 4.6
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 2,
+     "key": "shrug",
+     "in": 0.5,
+     "out": 4.6
+    },
+    "picture": [
+     {
+      "shot": 2,
+      "key": "shrug",
+      "in": 0.5,
+      "out": 4.6
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 3,
+     "key": "enter",
+     "in": 0.3,
+     "out": 7.8
+    },
+    "picture": [
+     {
+      "shot": 3,
+      "key": "enter",
+      "in": 0.3,
+      "out": 1.8
+     },
+     {
+      "shot": 4,
+      "key": "heels",
+      "in": 1.0,
+      "out": 2.4
+     },
+     {
+      "shot": 3,
+      "key": "enter",
+      "in": 3.2,
+      "out": 7.8
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 5,
+     "key": "choke",
+     "in": 0.3,
+     "out": 5.0
+    },
+    "picture": [
+     {
+      "shot": 5,
+      "key": "choke",
+      "in": 0.3,
+      "out": 5.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 6,
+     "key": "ask",
+     "in": 0.3,
+     "out": 5.0
+    },
+    "picture": [
+     {
+      "shot": 6,
+      "key": "ask",
+      "in": 0.3,
+      "out": 5.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 7,
+     "key": "eyes",
+     "in": 0.3,
+     "out": 4.6
+    },
+    "picture": [
+     {
+      "shot": 7,
+      "key": "eyes",
+      "in": 0.3,
+      "out": 4.6
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 8,
+     "key": "deny",
+     "in": 0.3,
+     "out": 4.9
+    },
+    "picture": [
+     {
+      "shot": 8,
+      "key": "deny",
+      "in": 0.3,
+      "out": 4.9
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 9,
+     "key": "grip",
+     "in": 1.0,
+     "out": 2.6
+    },
+    "picture": [
+     {
+      "shot": 9,
+      "key": "grip",
+      "in": 1.0,
+      "out": 2.6
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 10,
+     "key": "falter",
+     "in": 0.4,
+     "out": 4.4
+    },
+    "picture": [
+     {
+      "shot": 10,
+      "key": "falter",
+      "in": 0.4,
+      "out": 4.4
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 11,
+     "key": "mirror",
+     "in": 0.4,
+     "out": 7.8
+    },
+    "picture": [
+     {
+      "shot": 11,
+      "key": "mirror",
+      "in": 0.4,
+      "out": 7.8
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 12,
+     "key": "carton",
+     "in": 0.5,
+     "out": 3.5
+    },
+    "picture": [
+     {
+      "shot": 12,
+      "key": "carton",
+      "in": 0.5,
+      "out": 3.5
+     }
+    ],
+    "overlay": "7 ปีก่อน"
+   },
+   {
+    "audio": {
+     "shot": 13,
+     "key": "place",
+     "in": 0.8,
+     "out": 2.8
+    },
+    "picture": [
+     {
+      "shot": 13,
+      "key": "place",
+      "in": 0.8,
+      "out": 2.8
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 14,
+     "key": "peek",
+     "in": 0.6,
+     "out": 3.0
+    },
+    "picture": [
+     {
+      "shot": 14,
+      "key": "peek",
+      "in": 0.6,
+      "out": 3.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 15,
+     "key": "read",
+     "in": 0.3,
+     "out": 4.6
+    },
+    "picture": [
+     {
+      "shot": 15,
+      "key": "read",
+      "in": 0.3,
+      "out": 4.6
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 16,
+     "key": "pick",
+     "in": 0.3,
+     "out": 4.9
+    },
+    "picture": [
+     {
+      "shot": 16,
+      "key": "pick",
+      "in": 0.3,
+      "out": 4.9
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 17,
+     "key": "blink",
+     "in": 0.5,
+     "out": 3.3
+    },
+    "picture": [
+     {
+      "shot": 17,
+      "key": "blink",
+      "in": 0.5,
+      "out": 3.3
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 18,
+     "key": "again",
+     "in": 0.3,
+     "out": 5.0
+    },
+    "picture": [
+     {
+      "shot": 18,
+      "key": "again",
+      "in": 0.3,
+      "out": 5.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 19,
+     "key": "startle",
+     "in": 0.4,
+     "out": 3.4
+    },
+    "picture": [
+     {
+      "shot": 19,
+      "key": "startle",
+      "in": 0.4,
+      "out": 3.4
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 20,
+     "key": "milk",
+     "in": 0.5,
+     "out": 5.0
+    },
+    "picture": [
+     {
+      "shot": 20,
+      "key": "milk",
+      "in": 0.5,
+      "out": 5.0
+     }
+    ],
+    "overlay": "อีก 90 วัน แคปซูลเวลาจะถูกเปิด"
+   }
+  ]
+ },
+ "EP2": {
+  "title": "นมกล่องแรก",
+  "scenes": [
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เอิล ม.ปลาย"
+    ],
+    "beat": "Hook: ม.4 วันแรก หนังสือหล่นกระจาย",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Busy open-air corridor of a Thai high school on a bright morning, green-painted railings, cream walls, students in white uniforms walking past, long shadows on the tiled floor. A banner reading \"ยินดีต้อนรับ ม.4\" on the railing. Medium shot, the camera tracks backward with her. <Picture 1> Thai teenage girl, about 16, long straight black hair half-up with a white ribbon, Thai school uniform: white short-sleeve blouse with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, navy pleated skirt, is already walking with a tall stack of textbooks in the first frame; a passing student bumps her, the books crash and scatter on the floor; she gasps: \"ตายแล้ว!\" and kneels to gather them. Only the girl speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: chatter, books thudding on tiles, gasp\nnon_diegetic_music: bright playful pizzicato that stops on the crash"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: หนังสือกระแทกพื้น",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Busy open-air corridor of a Thai high school on a bright morning, green-painted railings, cream walls, students in white uniforms walking past, long shadows on the tiled floor. Ground-level close-up of the tiled floor, fixed camera. A stack of textbooks hits the tiles and slides apart across the floor, pages flipping. No faces in frame. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: books slapping on tiles\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "เป็ดอยากช่วยแต่เดินผ่านไป (เสียงในใจ)",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Busy open-air corridor of a Thai high school on a bright morning, green-painted railings, cream walls, students in white uniforms walking past, long shadows on the tiled floor. Textbooks scattered on the floor near the bottom of the frame. Medium shot, eye level; fixed camera. <Picture 1> thin Thai teenage boy, about 16, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, stops a few steps from the scattered books, half reaches out a hand, pulls it back, lowers his head, turns around and walks away down the corridor with his back to the camera. Once his back is turned: \"ช่วยเขาสิ... ไม่กล้าว่ะ\" The quoted thought is an inner voice-over, not spoken aloud: it plays only after he has turned his back to the camera. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: his hesitant footsteps, chatter\nnon_diegetic_music: soft awkward plucked guitar"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: มือที่ชักกลับ",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Busy open-air corridor of a Thai high school on a bright morning, green-painted railings, cream walls, students in white uniforms walking past, long shadows on the tiled floor. Close-up at hip height, fixed camera. A teenage boy's hand in a white short-sleeve school shirt reaches out halfway, hesitates in mid-air, then curls into a fist and pulls back. No faces in frame. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: corridor chatter\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เอก ม.ปลาย",
+     "เอิล ม.ปลาย"
+    ],
+    "beat": "เอกเข้ามาช่วยแทน",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Busy open-air corridor of a Thai high school on a bright morning, green-painted railings, cream walls, students in white uniforms walking past, long shadows on the tiled floor. Textbooks on the floor. Low medium shot from her side: she is soft in the left foreground, he is sharp and faces the camera in three-quarter view; fixed camera. <Picture 1> tall sporty Thai teenage boy, about 17, short spiky black hair, Thai school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest and a plain left pocket, sleeves rolled up, navy trousers, crouches beside <Picture 2> Thai teenage girl, about 16, long straight black hair half-up with a white ribbon, Thai school uniform: white short-sleeve blouse with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, navy pleated skirt, scoops up the books, stands and hands her the stack with a grin: \"ระวังหน่อยสิ ม.4 ใหม่ใช่ไหม\" Only the tall boy speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: a basketball bounce, books stacked\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เอิล ม.ปลาย"
+    ],
+    "beat": "เอิลขอบคุณ",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Busy open-air corridor of a Thai high school on a bright morning, green-painted railings, cream walls, students in white uniforms walking past, long shadows on the tiled floor. Medium close-up, three-quarter view, looking up at him off-screen; fixed camera. <Picture 1> Thai teenage girl, about 16, long straight black hair half-up with a white ribbon, Thai school uniform: white short-sleeve blouse with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, navy pleated skirt, hugs the stack of books to her chest and smiles shyly: \"ขอบคุณนะ\" Only the girl speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: corridor chatter\nnon_diegetic_music: light teen pop guitar after her line"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "เป็ดแอบมองจากไกลๆ",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Busy open-air corridor of a Thai high school on a bright morning, green-painted railings, cream walls, students in white uniforms walking past, long shadows on the tiled floor. Medium shot, half of him hidden behind a concrete pillar; fixed camera. <Picture 1> thin Thai teenage boy, about 16, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, watches from further down the corridor, pushes his glasses up, his shoulders drop, and he turns away. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: distant chatter\nnon_diegetic_music: soft awkward plucked guitar"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "คืนนั้นเป็ดเขียนโน้ต (เสียงในใจ)",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Small Thai teenager's bedroom at night, wooden walls, a planet poster, a study desk under a warm desk lamp with a pad of yellow sticky notes and a pink strawberry-milk carton, a dark window behind. Starts as a close-up of his hand drawing on the note (his face out of frame), then slowly tilts up to a medium close-up of his face in the warm lamp light. <Picture 1> thin Thai teenage boy, about 16, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, carefully draws a star on a yellow sticky note and writes under it: \"ไม่ต้องรู้ว่าใคร... แค่อยากให้เธอยิ้ม\" When the camera reaches his face he is smiling to himself with his mouth closed. The quoted thought is an inner voice-over, not spoken aloud: it plays while only his hand is in frame. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: crickets, pen scratching, clock ticking\nnon_diegetic_music: tender solo acoustic guitar"
+   },
+   {
+    "mode": "chain",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "แปะโน้ตบนกล่องนม ปิดไฟ",
+    "prompt": "integrated_multimodal_description: continuing the same motion, the thin boy in oversized round glasses looks down at the desk, peels the star note off the pad and presses it flat onto the front of the pink strawberry-milk carton that stands on the desk beside the lamp; the yellow note now sits on the pink carton. He smiles shyly and switches off the desk lamp. Same bedroom, same light, same camera framing. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: note peel, lamp click, crickets\nnon_diegetic_music: guitar holds one warm chord"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: กล่องนมใต้แสงโคมไฟ",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Small Thai teenager's bedroom at night, wooden walls, a planet poster, a study desk under a warm desk lamp with a pad of yellow sticky notes and a pink strawberry-milk carton, a dark window behind. Close-up on the desk, fixed camera. A pink strawberry-milk carton stands in the warm circle of light from the desk lamp beside a pad of yellow sticky notes. No faces in frame. No subtitles, no captions, no on-screen text.\noverall_soundscape: clock ticking\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "เช้าตรู่ แอบวางนม",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Empty Thai high-school classroom at dawn, rows of wooden desks, tall windows with white curtains, green trees outside, a cream wooden door with a glass panel, warm golden light and dust in the air. Wide shot from the back of the room, then the camera slowly pushes in toward the desk by the window. <Picture 1> thin Thai teenage boy, about 16, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, tiptoes in, places the strawberry-milk carton with the star note on the desk by the window, glances nervously at the door and hurries out; the clip ends on the carton alone in the golden light. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: birds, quick footsteps\nnon_diegetic_music: nostalgic acoustic guitar"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เอิล ม.ปลาย"
+    ],
+    "beat": "เอิลเจอนม อ่านโน้ต",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom in the morning, rows of wooden desks, a clean blank green chalkboard, tall windows with green trees outside, classmates in white uniforms at their desks softly out of focus. Medium close-up, three-quarter view, window light; fixed camera. <Picture 1> Thai teenage girl, about 16, long straight black hair half-up with a white ribbon, Thai school uniform: white short-sleeve blouse with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, navy pleated skirt, is already sitting down at her desk in the first frame, notices the carton, peels the note and reads it aloud softly: \"เป็นกำลังใจให้นะ ยิ้มเยอะๆ\" then smiles in surprise. Only the girl speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: classroom chatter, paper rustle\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: โน้ตรูปดาวในมือเอิล",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom in the morning, rows of wooden desks, a clean blank green chalkboard, tall windows with green trees outside, classmates in white uniforms at their desks softly out of focus. Close-up of hands at desk height, fixed camera. A teenage girl's hands peel a yellow sticky note with a hand-drawn star off a pink strawberry-milk carton. No faces in frame. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: paper peel\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เอิล ม.ปลาย",
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "เบาะแส: สายตาเอิลหยุดที่เป็ด",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom in the morning, rows of wooden desks, a clean blank green chalkboard, tall windows with green trees outside, classmates in white uniforms at their desks softly out of focus. Over-the-shoulder from behind her: her ribbon and hair soft in the left foreground, the back row sharp; fixed camera. <Picture 1> Thai teenage girl, about 16, long straight black hair half-up with a white ribbon, Thai school uniform: white short-sleeve blouse with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, navy pleated skirt, holds the pink strawberry-milk carton with the yellow star note and scans the room; her gaze stops on <Picture 2> thin Thai teenage boy, about 16, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, at a back-row desk, hiding behind an open textbook; he peeks over the book, their eyes meet and he ducks back down. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: chatter fading, clock ticking\nnon_diegetic_music: soft suspenseful music box"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "เป็ดหลุดปาก \"ไม่ใช่ผมนะ\"",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom in the morning, rows of wooden desks, a clean blank green chalkboard, tall windows with green trees outside, classmates in white uniforms at their desks softly out of focus. Medium close-up, three-quarter view toward her off-screen front; fixed camera. <Picture 1> thin Thai teenage boy, about 16, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, is already shooting up from his chair in the first frame, the textbook falling, and blurts out red-faced: \"ไม่ใช่ผมนะ!\" Classmates nearby turn to stare. Only the thin boy speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: chair scraping loudly, chatter stops\nnon_diegetic_music: comic record scratch after the line"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: เพื่อนทั้งห้องหันมามอง",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom in the morning, rows of wooden desks, a clean blank green chalkboard, tall windows with green trees outside, classmates in white uniforms at their desks softly out of focus. Wide shot from the back row toward the front, fixed camera. Rows of students in white school uniforms turn around in their seats at the same time, seen from behind and in profile, all looking toward the back of the room. No faces in frame. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: chairs creaking, total silence\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เอิล ม.ปลาย"
+    ],
+    "beat": "เอิลงง",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom in the morning, rows of wooden desks, a clean blank green chalkboard, tall windows with green trees outside, classmates in white uniforms at their desks softly out of focus. Close-up, three-quarter view; fixed camera. <Picture 1> Thai teenage girl, about 16, long straight black hair half-up with a white ribbon, Thai school uniform: white short-sleeve blouse with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, navy pleated skirt, holds the pink strawberry-milk carton with the yellow star note, frowns, tilts her head at him and says slowly: \"...ฉันยังไม่ได้ถามอะไรเลยนะ\" then a tiny curious smile appears at the corner of her mouth. Only the girl speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: quiet classroom, a classmate giggles\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "เป็ดยืนค้าง หน้าแดง",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom in the morning, rows of wooden desks, a clean blank green chalkboard, tall windows with green trees outside, classmates in white uniforms at their desks softly out of focus. Medium close-up; fixed camera. <Picture 1> thin Thai teenage boy, about 16, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, stands frozen behind his desk, red-faced, mouth pressed shut, eyes wide. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: quiet classroom\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "Cliffhanger: เป็ดทรุดนั่งหน้าแดง",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom in the morning, rows of wooden desks, a clean blank green chalkboard, tall windows with green trees outside, classmates in white uniforms at their desks softly out of focus. Medium shot; fixed camera. <Picture 1> thin Thai teenage boy, about 16, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, slowly sinks back into his chair, red-faced, and hides his face behind the textbook. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: a pen drops\nnon_diegetic_music: romantic theme plucks once, cut to silence"
+   }
+  ],
+  "edit": [
+   {
+    "audio": {
+     "shot": 1,
+     "key": "drop",
+     "in": 0.3,
+     "out": 7.9
+    },
+    "picture": [
+     {
+      "shot": 1,
+      "key": "drop",
+      "in": 0.3,
+      "out": 2.5
+     },
+     {
+      "shot": 2,
+      "key": "books",
+      "in": 0.6,
+      "out": 1.8
+     },
+     {
+      "shot": 1,
+      "key": "drop",
+      "in": 3.7,
+      "out": 7.9
+     }
+    ],
+    "overlay": "7 ปีก่อน · ม.4 วันแรก"
+   },
+   {
+    "audio": {
+     "shot": 3,
+     "key": "hesitate",
+     "in": 0.3,
+     "out": 8.0
+    },
+    "picture": [
+     {
+      "shot": 3,
+      "key": "hesitate",
+      "in": 0.3,
+      "out": 1.3
+     },
+     {
+      "shot": 4,
+      "key": "hand",
+      "in": 0.8,
+      "out": 2.6
+     },
+     {
+      "shot": 3,
+      "key": "hesitate",
+      "in": 3.1,
+      "out": 8.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 5,
+     "key": "help",
+     "in": 1.5,
+     "out": 7.8
+    },
+    "picture": [
+     {
+      "shot": 5,
+      "key": "help",
+      "in": 1.5,
+      "out": 7.8
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 6,
+     "key": "thanks",
+     "in": 0.3,
+     "out": 5.0
+    },
+    "picture": [
+     {
+      "shot": 6,
+      "key": "thanks",
+      "in": 0.3,
+      "out": 5.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 7,
+     "key": "pillar",
+     "in": 0.5,
+     "out": 3.5
+    },
+    "picture": [
+     {
+      "shot": 7,
+      "key": "pillar",
+      "in": 0.5,
+      "out": 3.5
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 8,
+     "key": "write",
+     "in": 0.3,
+     "out": 8.0
+    },
+    "picture": [
+     {
+      "shot": 8,
+      "key": "write",
+      "in": 0.3,
+      "out": 4.3
+     },
+     {
+      "shot": 10,
+      "key": "lamp",
+      "in": 0.8,
+      "out": 2.3
+     },
+     {
+      "shot": 8,
+      "key": "write",
+      "in": 5.8,
+      "out": 8.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 9,
+     "key": "stick",
+     "in": 0.0,
+     "out": 5.0
+    },
+    "picture": [
+     {
+      "shot": 9,
+      "key": "stick",
+      "in": 0.0,
+      "out": 5.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 11,
+     "key": "sneak",
+     "in": 0.6,
+     "out": 5.2
+    },
+    "picture": [
+     {
+      "shot": 11,
+      "key": "sneak",
+      "in": 0.6,
+      "out": 5.2
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 12,
+     "key": "find",
+     "in": 1.5,
+     "out": 7.2
+    },
+    "picture": [
+     {
+      "shot": 12,
+      "key": "find",
+      "in": 1.5,
+      "out": 3.1
+     },
+     {
+      "shot": 13,
+      "key": "note",
+      "in": 0.8,
+      "out": 2.3
+     },
+     {
+      "shot": 12,
+      "key": "find",
+      "in": 4.6,
+      "out": 7.2
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 14,
+     "key": "scan",
+     "in": 0.5,
+     "out": 6.5
+    },
+    "picture": [
+     {
+      "shot": 14,
+      "key": "scan",
+      "in": 0.5,
+      "out": 6.5
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 15,
+     "key": "blurt",
+     "in": 0.3,
+     "out": 5.0
+    },
+    "picture": [
+     {
+      "shot": 15,
+      "key": "blurt",
+      "in": 0.3,
+      "out": 5.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 16,
+     "key": "stare",
+     "in": 0.8,
+     "out": 2.6
+    },
+    "picture": [
+     {
+      "shot": 16,
+      "key": "stare",
+      "in": 0.8,
+      "out": 2.6
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 17,
+     "key": "puzzled",
+     "in": 0.3,
+     "out": 4.6
+    },
+    "picture": [
+     {
+      "shot": 18,
+      "key": "frozen",
+      "in": 0.6,
+      "out": 2.0
+     },
+     {
+      "shot": 17,
+      "key": "puzzled",
+      "in": 1.7,
+      "out": 4.6
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 19,
+     "key": "sink",
+     "in": 0.3,
+     "out": 5.0
+    },
+    "picture": [
+     {
+      "shot": 19,
+      "key": "sink",
+      "in": 0.3,
+      "out": 5.0
+     }
+    ],
+    "overlay": "อีก 89 วัน…"
+   }
+  ]
+ },
+ "EP3": {
+  "title": "ร่มคันนั้น",
+  "scenes": [
+   {
+    "mode": "ref",
+    "duration_seconds": 10,
+    "characters": [
+     "เอิล ม.ปลาย",
+     "เป็ด ม.ปลาย",
+     "ป้ายโรงเรียน"
+    ],
+    "beat": "Hook: ร่มถูกวางข้างเอิล เด็กผู้ชายวิ่งตากฝน",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Heavy monsoon rain at the front gate of a Thai high school in the late afternoon, a covered waiting shelter with a long wooden bench, rain pouring off the roof edge in sheets, puddles on the road, wet green trees, grey stormy light. Behind the shelter stands the school name sign: light-blue pillars, white board with red Thai lettering \"โรงเรียนจรัญพิทยาคม\", school crest on top, green hedge in front exactly as in <Picture 3>, clearly readable. Wide shot, girl centered; fixed camera. <Picture 1> Thai teenage girl, about 17, long straight black hair half-up with a white ribbon, Thai school uniform: white short-sleeve blouse with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, navy pleated skirt, sits on the bench hugging her bag, looking at the rain. <Picture 2> thin Thai teenage boy, about 17, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, is already walking up behind the bench in the first frame, quietly leans a folded navy-blue umbrella against the bench beside her without a word, pulls his backpack over his head and dashes out into the pouring rain. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: torrential rain on a tin roof, splashing footsteps, distant thunder\nnon_diegetic_music: wistful piano melody"
+   },
+   {
+    "mode": "chain",
+    "duration_seconds": 5,
+    "characters": [
+     "เอิล ม.ปลาย"
+    ],
+    "beat": "เอิลหยิบร่มขึ้นมา",
+    "prompt": "integrated_multimodal_description: continuing the same motion, the girl with the white ribbon notices the navy-blue umbrella, picks it up and stands, looking out into the rain where the boy disappeared. Same rainy school-gate shelter, same light, same camera framing. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: pouring rain, thunder rumble\nnon_diegetic_music: piano continues"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: มือวางร่มพิงม้านั่ง",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Heavy monsoon rain at the front gate of a Thai high school in the late afternoon, a covered waiting shelter with a long wooden bench, rain pouring off the roof edge in sheets, puddles on the road, wet green trees, grey stormy light. Close-up at bench height, fixed camera. A teenage boy's hand in a white short-sleeve school shirt gently leans a folded navy-blue umbrella against a wooden bench and lets go. No faces in frame. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: umbrella tapping the bench, rain\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: ร่มเปียกในมือ",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Heavy monsoon rain at the front gate of a Thai high school in the late afternoon, a covered waiting shelter with a long wooden bench, rain pouring off the roof edge in sheets, puddles on the road, wet green trees, grey stormy light. Close-up of hands, fixed camera. A teenage girl's hands hold a folded navy-blue umbrella; rain drips from the roof edge in the background. No faces in frame. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: rain dripping\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เอิล ม.ปลาย",
+     "ป้ายโรงเรียน"
+    ],
+    "beat": "เอิลตะโกนถาม",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Heavy monsoon rain at the front gate of a Thai high school in the late afternoon, a covered waiting shelter with a long wooden bench, rain pouring off the roof edge in sheets, puddles on the road, wet green trees, grey stormy light. Behind her, across the flooded forecourt, stands the school name sign: light-blue pillars, white board with red Thai lettering \"โรงเรียนจรัญพิทยาคม\", school crest on top, green hedge in front exactly as in <Picture 2>. Medium close-up from in front of the bench, she is in three-quarter view looking off-screen right; fixed camera. <Picture 1> Thai teenage girl, about 17, long straight black hair half-up with a white ribbon, Thai school uniform: white short-sleeve blouse with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, navy pleated skirt, stands at the front edge of the shelter holding the folded umbrella and calls out toward the rain off-screen right: \"เดี๋ยว! ร่มของใคร...\" Only the girl speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: pouring rain swallowing her voice\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: เงาเด็กผู้ชายวิ่งหายไปในฝน",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Heavy monsoon rain at the front gate of a Thai high school in the late afternoon, a covered waiting shelter with a long wooden bench, rain pouring off the roof edge in sheets, puddles on the road, wet green trees, grey stormy light. Wide shot down the flooded road, fixed camera. Far away in the heavy rain, the blurred silhouette of a thin boy holding a backpack over his head runs away and disappears into the grey downpour; no face visible. No faces in frame. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: rain, fading splashing footsteps\nnon_diegetic_music: wistful piano phrase"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "เป็ดป่วย 3 วัน (เสียงในใจ)",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Small Thai teenager's bedroom on a rainy day, wooden walls, raindrops streaming down the window, a planet poster, a glass of water, a strip of medicine and crumpled tissues on the bedside table, dim grey light. Starts on the rain streaking down the window, then pans to him in bed in a medium shot. <Picture 1> thin Thai teenage boy, about 17, oversized round black glasses, messy short black hair, wearing a plain grey T-shirt instead of his school uniform, his white school shirt with the small school initials \"จ.พ.\" hanging on the chair, lies in bed with a fever patch on his forehead, sneezes, then turns his head away from the camera to stare at the window: \"เธอได้ใช้ร่มไหมนะ...\" The quoted thought is an inner voice-over, not spoken aloud: it plays only after he has turned his face to the window. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: rain on the window, sneeze, clock ticking\nnon_diegetic_music: gentle melancholic guitar"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เอิล ม.ปลาย"
+    ],
+    "beat": "เอิลถามทั้งห้อง",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Thai high-school classroom on a rainy morning, rows of wooden desks with classmates in white uniforms, a clean blank green chalkboard, rain-streaked windows on the right, ceiling fans, one empty desk at the back by the window. Medium close-up from the middle of the room, heads of classmates soft in the foreground; fixed camera. <Picture 1> Thai teenage girl, about 17, long straight black hair half-up with a white ribbon, Thai school uniform: white short-sleeve blouse with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, navy pleated skirt, stands at the front by the chalkboard, holds up the folded navy-blue umbrella and asks the class: \"ร่มคันนี้ของใครคะ\" Classmates shrug. Only the girl speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: rain on windows, murmurs\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "chain",
+    "duration_seconds": 5,
+    "characters": [
+     "เอิล ม.ปลาย"
+    ],
+    "beat": "เอิลมองโต๊ะว่าง",
+    "prompt": "integrated_multimodal_description: continuing the same motion, the girl slowly lowers the umbrella; her eyes drift to the back of the room and stay there, her smile fading as she hugs the umbrella to her chest. Same rainy classroom, same light, same camera framing. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: rain tapping on glass, murmurs fade\nnon_diegetic_music: single soft piano phrase"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "POV: โต๊ะว่างของเป็ด",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Thai high-school classroom on a rainy morning, rows of wooden desks with classmates in white uniforms, a clean blank green chalkboard, rain-streaked windows on the right, ceiling fans, one empty desk at the back by the window. Her point of view, a slow push-in. The empty wooden desk and chair at the back by the rain-streaked window. No faces in frame. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: rain on glass\nnon_diegetic_music: piano phrase fades"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เอก ม.ปลาย"
+    ],
+    "beat": "เอกสังเกตสายตาเอิล",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Thai high-school classroom on a rainy morning, rows of wooden desks with classmates in white uniforms, a clean blank green chalkboard, rain-streaked windows on the right, ceiling fans, one empty desk at the back by the window. Medium close-up, three-quarter view; fixed camera. <Picture 1> tall sporty Thai teenage boy, about 17, short spiky black hair, Thai school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest and a plain left pocket, sleeves rolled up, navy trousers, sits in the middle row with a basketball on his desk, follows her gaze back to the empty desk, then looks at her, his lazy grin fading into curiosity. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: rain, murmurs\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "หลายวันต่อมา ฝนหยุด",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai classroom at lunch break, wooden desks, a cream wall, warm light from the windows on the left, nobody in the room. Tight close-up on the cream wall beside the wooden classroom door; the hanging umbrella fills most of the frame; fixed camera. Bright sunlight moves across the navy-blue umbrella hanging on its hook by the door, now dry. No faces in frame. No subtitles, no captions, no on-screen text.\noverall_soundscape: lunch-break chatter fading in\nnon_diegetic_music: playful bass pizzicato"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เป็ด ม.ปลาย",
+     "เอก ม.ปลาย"
+    ],
+    "beat": "เอกขอลอกการบ้าน",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom at lunch break, wooden desks, a clean blank green chalkboard, windows on the left with bright light, a navy-blue umbrella hanging on a hook by the door, a few classmates eating snacks far in the background. Medium two-shot favoring him: the tall boy faces the camera in three-quarter view, the thin boy in profile at his desk by the window; fixed camera. <Picture 1> thin Thai teenage boy, about 17, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, pale, coughs at his desk. <Picture 2> tall sporty Thai teenage boy, about 17, short spiky black hair, Thai school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest and a plain left pocket, sleeves rolled up, navy trousers, flops into the seat next to him in the first second, grabs his notebook and grins: \"ขอลอกการบ้านหน่อย\" Only the tall boy speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: chatter, cough, chair creak\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "chain",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด ม.ปลาย",
+     "เอก ม.ปลาย"
+    ],
+    "beat": "โน้ตรูปดาวหล่นออกมา",
+    "prompt": "integrated_multimodal_description: continuing the same motion, the tall boy flips through the notebook and a bundle of yellow star sticky notes slides out onto the desk; he raises his eyebrows; the thin boy freezes, eyes wide. Same sunny classroom, same light, same camera framing. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: pages flipping, notes fluttering, sudden quiet\nnon_diegetic_music: comic suspense sting"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: โน้ตดาวกระจายเต็มโต๊ะ",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai classroom at lunch break, wooden desks, a cream wall, warm light from the windows on the left, nobody in the room. Top-down close-up, the camera points straight down and the wooden desktop fills the whole frame edge to edge; fixed camera. Dozens of yellow sticky notes with hand-drawn stars lie scattered across a wooden school desk beside an open notebook. No faces in frame. No subtitles, no captions, no on-screen text.\noverall_soundscape: sudden quiet\nnon_diegetic_music: comic suspense sting fades"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เอก ม.ปลาย"
+    ],
+    "beat": "เอก: มึงชอบเอิลเหรอ",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom at lunch break, wooden desks, a clean blank green chalkboard, windows on the left with bright light, a navy-blue umbrella hanging on a hook by the door, a few classmates eating snacks far in the background. Medium close-up, three-quarter view toward the thin boy off-screen left; fixed camera. <Picture 1> tall sporty Thai teenage boy, about 17, short spiky black hair, Thai school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest and a plain left pocket, sleeves rolled up, navy trousers, sits sideways in his chair, holds up one yellow star note between two fingers and smirks: \"มึงชอบเอิลเหรอ\" Only the tall boy speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: muffled chatter\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 5,
+    "characters": [
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "เป็ด: บ้า ไม่ได้ชอบ",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom at lunch break, wooden desks, a clean blank green chalkboard, windows on the left with bright light, a navy-blue umbrella hanging on a hook by the door, a few classmates eating snacks far in the background. Medium close-up, three-quarter view toward the tall boy off-screen right; fixed camera. <Picture 1> thin Thai teenage boy, about 17, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, turns red, snatches at the note out of frame and snaps: \"บ้า ไม่ได้ชอบสักหน่อย\" Only the thin boy speaks; everyone else keeps their lips closed. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: paper snatch, desk bump\nnon_diegetic_music: none"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เป็ด ม.ปลาย",
+     "เอก ม.ปลาย"
+    ],
+    "beat": "เป็ดกอดสมุด หันไปทางหน้าต่าง (เสียงในใจ)",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom at lunch break, wooden desks, a clean blank green chalkboard, windows on the left with bright light, a navy-blue umbrella hanging on a hook by the door, a few classmates eating snacks far in the background. Medium shot, the thin boy sharp in the foreground, the tall boy soft behind him; fixed camera. <Picture 1> thin Thai teenage boy, about 17, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers, sweeps the star notes into the notebook, hugs it and turns his face away toward the window. <Picture 2> tall sporty Thai teenage boy, about 17, short spiky black hair, Thai school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest and a plain left pocket, sleeves rolled up, navy trousers, watches him quietly. Once his face is turned to the window: \"ชอบสิ... ชอบมาตั้งนานแล้ว\" The quoted thought is an inner voice-over, not spoken aloud: it plays only after he has turned his face to the window. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: papers shuffled, soft cough\nnon_diegetic_music: tender guitar returns"
+   },
+   {
+    "mode": "ref",
+    "duration_seconds": 8,
+    "characters": [
+     "เอก ม.ปลาย",
+     "เป็ด ม.ปลาย"
+    ],
+    "beat": "Cliffhanger: เอกเก็บโน้ตใส่กระเป๋า",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom at lunch break, wooden desks, a clean blank green chalkboard, windows on the left with bright light, a navy-blue umbrella hanging on a hook by the door, a few classmates eating snacks far in the background. The thin boy soft in the foreground with his back half-turned, the tall boy sharp behind him; slow push-in on the tall boy's face. <Picture 1> tall sporty Thai teenage boy, about 17, short spiky black hair, Thai school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest and a plain left pocket, sleeves rolled up, navy trousers, picks up one yellow star note left on the desk, smiles at the corner of his mouth, folds it and slips it into his shirt pocket without a word, behind <Picture 2> thin Thai teenage boy, about 17, bowl-cut black hair, oversized round black glasses, Thai high-school uniform: white short-sleeve shirt with only the small navy-blue school initials \"จ.พ.\" embroidered on the right chest, dark navy trousers. Characters look at each other or at what they react to, never into the camera. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: paper folding, ambience fades\nnon_diegetic_music: low ominous cello note, cut to silence"
+   },
+   {
+    "mode": "text",
+    "duration_seconds": 5,
+    "characters": [],
+    "beat": "ภาพแทรก: นิ้วพับโน้ตใส่กระเป๋าเสื้อ",
+    "prompt": "integrated_multimodal_description: One continuous shot with no cuts inside the clip. Sunny Thai high-school classroom at lunch break, wooden desks, a clean blank green chalkboard, windows on the left with bright light, a navy-blue umbrella hanging on a hook by the door, a few classmates eating snacks far in the background. Extreme close-up framed from the collarbone down to the waist, the head stays above the top edge of the frame the whole time; fixed camera. Only a teenage boy's hands and shirt front are in frame: his fingers fold a yellow star sticky note in half and slip it into the plain left pocket of his white short-sleeve school shirt. No faces in frame. No subtitles, no captions, no on-screen text. Each school shirt carries only the small one-line school initials \"จ.พ.\" on the left chest; the backs and sleeves of the shirts are plain white, pockets are plain.\noverall_soundscape: paper folding\nnon_diegetic_music: none"
+   }
+  ],
+  "edit": [
+   {
+    "audio": {
+     "shot": 1,
+     "key": "umbrella",
+     "in": 0.4,
+     "out": 10.0
+    },
+    "picture": [
+     {
+      "shot": 1,
+      "key": "umbrella",
+      "in": 0.4,
+      "out": 3.2
+     },
+     {
+      "shot": 3,
+      "key": "lean",
+      "in": 0.8,
+      "out": 2.4
+     },
+     {
+      "shot": 1,
+      "key": "umbrella",
+      "in": 4.8,
+      "out": 10.0
+     }
+    ],
+    "overlay": "ม.5"
+   },
+   {
+    "audio": {
+     "shot": 2,
+     "key": "pickup",
+     "in": 0.0,
+     "out": 4.5
+    },
+    "picture": [
+     {
+      "shot": 2,
+      "key": "pickup",
+      "in": 0.0,
+      "out": 4.5
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 4,
+     "key": "drops",
+     "in": 0.8,
+     "out": 2.4
+    },
+    "picture": [
+     {
+      "shot": 4,
+      "key": "drops",
+      "in": 0.8,
+      "out": 2.4
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 5,
+     "key": "call",
+     "in": 0.3,
+     "out": 4.8
+    },
+    "picture": [
+     {
+      "shot": 5,
+      "key": "call",
+      "in": 0.3,
+      "out": 4.8
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 6,
+     "key": "runner",
+     "in": 0.6,
+     "out": 3.0
+    },
+    "picture": [
+     {
+      "shot": 6,
+      "key": "runner",
+      "in": 0.6,
+      "out": 3.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 7,
+     "key": "sick",
+     "in": 0.3,
+     "out": 7.4
+    },
+    "picture": [
+     {
+      "shot": 7,
+      "key": "sick",
+      "in": 0.3,
+      "out": 7.4
+     }
+    ],
+    "overlay": "ไม่สบาย 3 วัน"
+   },
+   {
+    "audio": {
+     "shot": 8,
+     "key": "ask",
+     "in": 0.3,
+     "out": 5.0
+    },
+    "picture": [
+     {
+      "shot": 8,
+      "key": "ask",
+      "in": 0.3,
+      "out": 5.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 9,
+     "key": "lower",
+     "in": 0.0,
+     "out": 4.5
+    },
+    "picture": [
+     {
+      "shot": 9,
+      "key": "lower",
+      "in": 0.0,
+      "out": 4.5
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 10,
+     "key": "desk",
+     "in": 0.8,
+     "out": 3.0
+    },
+    "picture": [
+     {
+      "shot": 10,
+      "key": "desk",
+      "in": 0.8,
+      "out": 3.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 11,
+     "key": "notice",
+     "in": 0.5,
+     "out": 3.8
+    },
+    "picture": [
+     {
+      "shot": 11,
+      "key": "notice",
+      "in": 0.5,
+      "out": 3.8
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 12,
+     "key": "hook",
+     "in": 0.8,
+     "out": 3.0
+    },
+    "picture": [
+     {
+      "shot": 12,
+      "key": "hook",
+      "in": 0.8,
+      "out": 3.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 13,
+     "key": "copy",
+     "in": 0.3,
+     "out": 8.0
+    },
+    "picture": [
+     {
+      "shot": 13,
+      "key": "copy",
+      "in": 0.3,
+      "out": 8.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 14,
+     "key": "spill",
+     "in": 0.0,
+     "out": 4.5
+    },
+    "picture": [
+     {
+      "shot": 14,
+      "key": "spill",
+      "in": 0.0,
+      "out": 4.5
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 15,
+     "key": "stars",
+     "in": 0.8,
+     "out": 2.6
+    },
+    "picture": [
+     {
+      "shot": 15,
+      "key": "stars",
+      "in": 0.8,
+      "out": 2.6
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 16,
+     "key": "tease",
+     "in": 0.3,
+     "out": 4.8
+    },
+    "picture": [
+     {
+      "shot": 16,
+      "key": "tease",
+      "in": 0.3,
+      "out": 4.8
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 17,
+     "key": "snap",
+     "in": 0.3,
+     "out": 5.0
+    },
+    "picture": [
+     {
+      "shot": 17,
+      "key": "snap",
+      "in": 0.3,
+      "out": 5.0
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 18,
+     "key": "hug",
+     "in": 0.3,
+     "out": 7.8
+    },
+    "picture": [
+     {
+      "shot": 18,
+      "key": "hug",
+      "in": 0.3,
+      "out": 7.8
+     }
+    ],
+    "overlay": ""
+   },
+   {
+    "audio": {
+     "shot": 19,
+     "key": "pocket",
+     "in": 0.4,
+     "out": 8.0
+    },
+    "picture": [
+     {
+      "shot": 19,
+      "key": "pocket",
+      "in": 0.4,
+      "out": 3.0
+     },
+     {
+      "shot": 20,
+      "key": "fold",
+      "in": 0.8,
+      "out": 2.4
+     },
+     {
+      "shot": 19,
+      "key": "pocket",
+      "in": 4.6,
+      "out": 8.0
+     }
+    ],
+    "overlay": "อีก 88 วัน…"
+   }
+  ]
+ }
+}
